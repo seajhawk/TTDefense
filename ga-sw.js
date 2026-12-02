@@ -1,22 +1,23 @@
 /* Galactic Defense / Tabletop Defense service worker template.
  * scripts/generate-sw.mjs fills the placeholders below and writes dist/ga-sw.js after `vite build`.
  * Supports both root (`/`) and subpath (e.g. `/TTDefense/`) deployments. */
-const GA_VERSION = 'b34c6f4598563080';
+const GA_VERSION = 'ad2504ae4f2d59a9';
 const GA_BASE = '/TTDefense/';
 const GA_PRECACHE = [
-  "/TTDefense/assets/BitmapFont-0NOA8xC4.js",
-  "/TTDefense/assets/CanvasRenderer-BCiwLY2l.js",
-  "/TTDefense/assets/Filter-CcfAA-62.js",
-  "/TTDefense/assets/RenderTargetSystem-qJxEpnTj.js",
-  "/TTDefense/assets/WebGLRenderer-DEEVei8Z.js",
-  "/TTDefense/assets/WebGPURenderer-BRp7DBoq.js",
+  "/TTDefense/assets/BitmapFont-A3Wsg8ok.js",
+  "/TTDefense/assets/CanvasRenderer-C5LVNYKC.js",
+  "/TTDefense/assets/Filter-BmrgOaa8.js",
+  "/TTDefense/assets/RenderTargetSystem-BbDhJcno.js",
+  "/TTDefense/assets/WebGLRenderer-Dl5_Q4AM.js",
+  "/TTDefense/assets/WebGPURenderer-D3Bm9A9c.js",
   "/TTDefense/assets/arcade-map.jpg",
   "/TTDefense/assets/biolab-map.jpg",
-  "/TTDefense/assets/browserAll-CtlJGmyU.js",
+  "/TTDefense/assets/browserAll-DGfeT-Vn.js",
   "/TTDefense/assets/castle-map.jpg",
+  "/TTDefense/assets/containment-map.jpg",
   "/TTDefense/assets/cyber-map.jpg",
-  "/TTDefense/assets/getTexelRangeRects-pSpHnVu7.js",
-  "/TTDefense/assets/index-DrtxHvyd.js",
+  "/TTDefense/assets/getTexelRangeRects-De33xmor.js",
+  "/TTDefense/assets/index-BH3WgcZH.js",
   "/TTDefense/assets/kitchen-map.jpg",
   "/TTDefense/assets/lawn-map.jpg",
   "/TTDefense/assets/mars-map.jpg",
@@ -24,7 +25,7 @@ const GA_PRECACHE = [
   "/TTDefense/assets/office-map.jpg",
   "/TTDefense/assets/us-dc-map.jpg",
   "/TTDefense/assets/volcano-map.jpg",
-  "/TTDefense/assets/webworkerAll-CX2Muryo.js",
+  "/TTDefense/assets/webworkerAll-DFFJbw9N.js",
   "/TTDefense/assets/zoo-map.jpg",
   "/TTDefense/icons/apple-touch-icon.png",
   "/TTDefense/icons/icon-192.png",
